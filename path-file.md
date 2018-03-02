@@ -1,6 +1,6 @@
 ```javascript
-  const a = 1;
-  new Promise((resolve, reject)=>{
-    resolve(1)
-  })
+const a = 1;
+new Promise((resolve, reject)=>{
+  resolve(1)
+})
 ```
